@@ -1,0 +1,78 @@
+{
+  "name": "stoch-lab",
+  "vision": "Bloomberg Terminal meets Feynman Lectures — premium light academic platform",
+  "stories": [
+    {
+      "id": 1,
+      "title": "Scaffold + Design System",
+      "description": "Next.js app with light Bloomberg/academic design system, CSS variables, typography (Geist + JetBrains Mono), mobile-first layout",
+      "status": "pending"
+    },
+    {
+      "id": 2,
+      "title": "Home Page + Track Selection",
+      "description": "Landing page with two track cards: Calcul Stochastique & Finance, ML Causal. Clean, editorial feel, French UI",
+      "status": "pending"
+    },
+    {
+      "id": 3,
+      "title": "Mobile Navigation",
+      "description": "Sticky bottom nav for iPhone, track breadcrumbs, lesson progress indicator, smooth transitions",
+      "status": "pending"
+    },
+    {
+      "id": 4,
+      "title": "Lesson Template Component",
+      "description": "9-section pedagogical format: intuition, notions, formules, variables, viz, retenir, pieges, check, refs. Reusable across both tracks",
+      "status": "pending"
+    },
+    {
+      "id": 5,
+      "title": "KaTeX Math Rendering",
+      "description": "Inline and block math with KaTeX, mobile-optimized sizing, horizontal scroll for wide equations",
+      "status": "pending"
+    },
+    {
+      "id": 6,
+      "title": "Track 1 — Produits Dérivés & No-Arbitrage",
+      "description": "Lesson A: derivatives basics, put-call parity, forwards, bounds. With payoff diagram visualization",
+      "status": "pending"
+    },
+    {
+      "id": 7,
+      "title": "Track 1 — Modèle Binomial → Black-Scholes",
+      "description": "Lesson B: binomial tree, risk-neutral pricing, convergence to BS. Interactive binomial tree viz",
+      "status": "pending"
+    },
+    {
+      "id": 8,
+      "title": "Track 2 — Expériences & Potential Outcomes",
+      "description": "Lesson A: RCTs, potential outcomes framework, ATE/CATE. Treatment effect visualization",
+      "status": "pending"
+    },
+    {
+      "id": 9,
+      "title": "Track 2 — BLP, GATES, CLAN",
+      "description": "Lesson B: best linear predictor, GATES groups, CLAN characteristics. Heterogeneity bar chart",
+      "status": "pending"
+    },
+    {
+      "id": 10,
+      "title": "Interactive Viz: Brownian Motion",
+      "description": "Animated Brownian motion paths with controls: drift, volatility sliders. Recharts line chart, real-time generation",
+      "status": "pending"
+    },
+    {
+      "id": 11,
+      "title": "Interactive Viz: Treatment Effect Heterogeneity",
+      "description": "CATE distribution chart with group sorting, confidence intervals, interactive quantile exploration",
+      "status": "pending"
+    },
+    {
+      "id": 12,
+      "title": "Content Architecture + Deploy",
+      "description": "JSON/markdown content structure for future enrichment, deploy to Vercel, Telegram report",
+      "status": "pending"
+    }
+  ]
+}
